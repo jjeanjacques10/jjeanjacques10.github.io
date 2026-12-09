@@ -1,10 +1,10 @@
 {{- $pag := $.Paginator }}
 {{- if gt $pag.TotalPages 1 }}
-<nav class="blog-paginator" aria-label="Pagination">
+<nav class="blog-paginator" aria-label="Paginação">
   {{- if $pag.HasPrev }}
-  <a href="{{ $pag.Prev.URL }}" class="paginator-btn" aria-label="Previous page">← Previous</a>
+  <a href="{{ $pag.Prev.URL }}" class="paginator-btn" aria-label="Página anterior">← Anterior</a>
   {{- else }}
-  <span class="paginator-btn disabled" aria-disabled="true">← Previous</span>
+  <span class="paginator-btn disabled" aria-disabled="true">← Anterior</span>
   {{- end }}
 
   {{- range $pag.Pagers }}
@@ -16,9 +16,9 @@
   {{- end }}
 
   {{- if $pag.HasNext }}
-  <a href="{{ $pag.Next.URL }}" class="paginator-btn" aria-label="Next page">Next →</a>
+  <a href="{{ $pag.Next.URL }}" class="paginator-btn" aria-label="Próxima página">Próxima →</a>
   {{- else }}
-  <span class="paginator-btn disabled" aria-disabled="true">Next →</span>
+  <span class="paginator-btn disabled" aria-disabled="true">Próxima →</span>
   {{- end }}
 </nav>
 {{- end }}

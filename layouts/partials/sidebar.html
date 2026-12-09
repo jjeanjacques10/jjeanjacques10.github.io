@@ -43,7 +43,7 @@
       {{- range where .Site.RegularPages.ByDate.Reverse "Section" "posts" }}
       <li class="article-summary-item">
         <a href="{{ .RelPermalink }}" class="article-summary-link">{{ .Title }}</a>
-        <time class="article-summary-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <time class="article-summary-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>
       </li>
       {{- end }}
     </ul>
@@ -71,7 +71,7 @@
 
   <!-- Follow Me -->
   <div class="sidebar-card">
-    <h4 class="sidebar-card__title">Follow Me</h4>
+    <h4 class="sidebar-card__title">Siga-me</h4>
     <div class="follow-links">
       {{- with .Site.Params.github }}
       <a href="https://github.com/{{ . }}" class="follow-btn" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -108,19 +108,19 @@
       {{- end }}
     </div>
     {{- if gt (len .Site.Taxonomies.tags) 10 }}
-    <a href="{{ "tags/" | relURL }}" class="show-more">Show more · View all →</a>
+    <a href="{{ "tags/" | relURL }}" class="show-more">Ver mais · Ver todas →</a>
     {{- end }}
   </div>
   {{- end }}
 
   <!-- Recent Posts -->
   <div class="sidebar-card">
-    <h4 class="sidebar-card__title">Recent Posts</h4>
+    <h4 class="sidebar-card__title">Posts recentes</h4>
     <ul class="recent-posts">
       {{- range first 3 .Site.RegularPages.ByDate.Reverse }}
       <li class="recent-post">
         <a href="{{ .RelPermalink }}" class="recent-post__title">{{ .Title }}</a>
-        <time class="recent-post__date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <time class="recent-post__date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>
       </li>
       {{- end }}
     </ul>
