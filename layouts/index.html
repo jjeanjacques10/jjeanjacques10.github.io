@@ -1,17 +1,6 @@
 {{ define "title" }}{{ .Site.Title }}{{ end }}
 
 {{ define "main" }}
-{{/* Hero compacto: visível só no mobile (<=900px). No desktop a sidebar já mostra o card "Perfil". */}}
-<section class="home-hero">
-  {{- with .Site.Params.github }}
-  <img class="home-hero__avatar" src="https://github.com/{{ . }}.png?size=96" alt="{{ $.Site.Params.author }}" width="72" height="72" loading="lazy">
-  {{- end }}
-  <div class="home-hero__content">
-    <p class="home-hero__title">{{ .Site.Params.author }}</p>
-    <p class="home-hero__subtitle">{{ .Site.Params.authorSubtitle }}</p>
-    <p class="home-hero__bio">{{ .Site.Params.bio }}</p>
-  </div>
-</section>
 <section class="post-list">
   <h2 class="section-title">Últimos Posts</h2>
   {{- $posts := where .Site.RegularPages "Section" "posts" -}}

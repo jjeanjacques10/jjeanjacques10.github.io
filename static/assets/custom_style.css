@@ -176,9 +176,6 @@ img { max-width: 100%; height: auto; display: block; }
 .blog-sidebar::-webkit-scrollbar-track { background: transparent; }
 .blog-sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
 
-/* ---- Home Hero (mobile only: desktop already shows the Perfil card in the sidebar) ---- */
-.home-hero { display: none; }
-
 /* ---- Section Title --------------------------------------- */
 .section-title {
   font-family: 'JetBrains Mono', monospace;
@@ -1116,41 +1113,6 @@ body.light-mode .markdown-body pre {
     position: static;
     max-height: none;
     overflow-y: visible;
-  }
-  .home-hero {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 16px;
-    margin-bottom: 12px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: var(--surface);
-  }
-  .home-hero__avatar {
-    width: 72px;
-    height: 72px;
-    border-radius: 50%;
-    border: 2px solid var(--border);
-    flex-shrink: 0;
-  }
-  .home-hero__content { min-width: 0; }
-  .home-hero__title {
-    margin: 0;
-    font-weight: 600;
-    color: var(--text);
-    font-size: 1rem;
-  }
-  .home-hero__subtitle {
-    margin: 0;
-    font-size: 0.8rem;
-    color: var(--text-muted);
-  }
-  .home-hero__bio {
-    margin: 6px 0 0;
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    line-height: 1.5;
   }
 }
 
