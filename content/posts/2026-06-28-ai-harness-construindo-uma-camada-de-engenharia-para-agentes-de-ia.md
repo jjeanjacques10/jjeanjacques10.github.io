@@ -5,6 +5,7 @@ description: "Como construir uma camada de engenharia para agentes de IA, permit
 tags: ["Engenharia de Software", "IA", "Harness", "Spec Driven Development"]
 series: ["IA no desenvolvimento"]
 cover: "/posts/images/2026-06-28-ai-harness-construindo-uma-camada-de-engenharia-para-agentes-de-ia/cover.png"
+coverAlt: "Ilustração estilo alquimia: mão robótica desenhando um círculo de transmutação com contexto, regras, ferramentas, memória, workflows e validações em volta do código"
 draft: false
 ---
 

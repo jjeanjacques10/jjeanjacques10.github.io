@@ -5,6 +5,7 @@ description: "Complexidade da tarefa, capacidade agêntica, raciocínio, context
 tags: ["IA", "Harness", "LLM"]
 series: ["IA no desenvolvimento"]
 cover: "/posts/images/2026-10-30-qual-o-melhor-modelo-de-llm-para-minha-tarefa/cover.png"
+coverAlt: "Três criaturas estilo Pokémon diante de uma placa com os caminhos Simples, Intermediária e Complexa"
 draft: false
 ---
 

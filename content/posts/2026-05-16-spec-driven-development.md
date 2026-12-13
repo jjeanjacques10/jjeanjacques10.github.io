@@ -5,6 +5,7 @@ description: "Como estou utilizando Spec Driven Development no dia a dia para re
 tags: ["Engenharia de Software", "IA", "Spec Driven Development"]
 series: ["IA no desenvolvimento"]
 cover: "/posts/images/2026-05-16-spec-driven-development/cover.png"
+coverAlt: "Ilustração estilo mangá de boxe com os 4 passos do Spec Driven Development: especificar, validar, implementar e validar"
 draft: false
 ---
 

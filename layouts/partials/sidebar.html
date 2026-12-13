@@ -40,7 +40,7 @@
   <div class="sidebar-card">
     <h4 class="sidebar-card__title">Sumário dos artigos</h4>
     <ul class="article-summary-list" aria-label="Sumário dos artigos publicados">
-      {{- range where .Site.RegularPages.ByDate.Reverse "Section" "posts" }}
+      {{- range first 5 (where .Site.RegularPages.ByDate.Reverse "Section" "posts") }}
       <li class="article-summary-item">
         <a href="{{ .RelPermalink }}" class="article-summary-link">{{ .Title }}</a>
         <time class="article-summary-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>
@@ -98,10 +98,10 @@
     </div>
   </div>
 
-  <!-- Quirks -->
+  <!-- Tags -->
   {{- if .Site.Taxonomies.tags }}
   <div class="sidebar-card">
-    <h4 class="sidebar-card__title">Quirks</h4>
+    <h4 class="sidebar-card__title">Tags</h4>
     <div class="tag-cloud">
       {{- range first 10 (.Site.Taxonomies.tags.ByCount) }}
       <a href="{{ .Page.RelPermalink }}" class="tag-badge">{{ .Page.Title | lower }}</a>
