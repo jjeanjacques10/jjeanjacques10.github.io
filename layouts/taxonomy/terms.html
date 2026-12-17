@@ -1,11 +1,11 @@
-{{ define "title" }}Quirks – {{ .Site.Title }}{{ end }}
+{{ define "title" }}Tags – {{ .Site.Title }}{{ end }}
 
 {{ define "main" }}
 <div class="quirk-archive">
 
   <header class="quirk-header">
     <div class="quirk-header__emblem">⚡</div>
-    <h1 class="quirk-header__title">Arquivo de Quirks</h1>
+    <h1 class="quirk-header__title">Arquivo de Tags</h1>
     <p class="quirk-header__subtitle">
       Quirk — a habilidade que define o tema do artigo.
       Quanto mais artigos, maior o domínio da habilidade.
@@ -15,7 +15,7 @@
   <div class="quirk-stats">
     <div class="quirk-stat">
       <span class="quirk-stat__value">{{ len .Data.Terms }}</span>
-      <span class="quirk-stat__label">Quirks descobertas</span>
+      <span class="quirk-stat__label">Tags encontradas</span>
     </div>
     <div class="quirk-stat">
       <span class="quirk-stat__value">{{ len (where .Site.RegularPages "Section" "posts") }}</span>

@@ -912,6 +912,12 @@ img { max-width: 100%; height: auto; display: block; }
   margin: 16px auto;
 }
 
+/* Render hook wraps body images in <picture> when a WebP variant exists.
+   display: contents keeps the <img> behaving as before (layout, lightbox). */
+.post-content picture {
+  display: contents;
+}
+
 .post-content img,
 .post-cover img {
   cursor: zoom-in;

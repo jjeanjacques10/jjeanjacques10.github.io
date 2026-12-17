@@ -51,6 +51,15 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-hugo-${{ hashFiles('**/hugo.toml') }}-
 
+      - name: Generate WebP variants for post images
+        # scripts/optimize-images.py converts heavy PNG/JPG body images to
+        # WebP (max 1200 px, quality 82). The render hook and cover-src
+        # partial prefer the .webp when it exists. Cover .webp files are
+        # already committed; body-image .webp files are build artifacts.
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 scripts/optimize-images.py
+
       - name: Build with Hugo
         env:
           HUGO_ENVIRONMENT: production
